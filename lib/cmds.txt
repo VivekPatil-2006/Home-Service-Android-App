@@ -1,0 +1,9 @@
+flutter build apk --flavor user --dart-define=FLAVOR=user -t lib/main.dart
+
+flutter build apk --flavor admin --dart-define=FLAVOR=admin -t lib/main.dart
+
+flutter build apk --flavor provider --dart-define=FLAVOR=provider -t lib/main.dart
+
+// Run
+
+flutter run --flavor user --dart-define=FLAVOR=user -t lib/main.dart
